@@ -1,0 +1,2939 @@
+{
+  "data": {
+    "opportunities": {
+      "data": [
+        {
+          "id": "1328624",
+          "title": "Sales Representative",
+          "organisation": {
+            "name": "Saphiredent"
+          },
+          "status": "open",
+          "applicants_count": 10,
+          "openings": 1,
+          "description": "Exchange Participant is responsible for being the key point of contact between an organisation and its clients by: answering queries, offering advice and introducing new products. His/her work includes: organising sales visits. demonstrating and presenting products. \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+          "backgrounds": [
+            {
+              "id": "176008124",
+              "constant_name": "Sales"
+            }
+          ],
+          "created_at": "2025-10-18T11:51:27Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1930",
+              "from": "1030",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1930",
+              "from": "1030",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1930",
+              "from": "1030",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1930",
+              "from": "1030",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1930",
+              "from": "1030",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 31400
+          }
+        },
+        {
+          "id": "1328613",
+          "title": "Sales Manager Intern",
+          "organisation": {
+            "name": "HYFROST"
+          },
+          "status": "open",
+          "applicants_count": 10,
+          "openings": 5,
+          "description": "Exchange Participant is responsible for being the key point of contact between an organisation and its clients by: answering queries, offering advice and introducing new products. His/her work includes: organising sales visits. demonstrating and presenting products.",
+          "backgrounds": [
+            {
+              "id": "175988496",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175988497",
+              "constant_name": "Marketing"
+            }
+          ],
+          "created_at": "2025-10-17T14:37:26Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "provided",
+            "transportation_covered": "covered",
+            "food_provided": "provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "1"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1900",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1900",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1900",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1900",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            }
+          ],
+          "specifics_info": {
+            "salary": 15000
+          }
+        },
+        {
+          "id": "1328610",
+          "title": "[CC] Employee Share Plan Support",
+          "organisation": {
+            "name": "DHL Group"
+          },
+          "status": "open",
+          "applicants_count": 43,
+          "openings": 1,
+          "description": "Are you interested in learning how the DHL Group's employee share plans are rolled out, managed and executed globally. Then you are right with us. We are looking for an engaged talent with a 'can do' mentality who enjoys working with data and various IT systems to support us in our daily tasks. You should have advanced Excel skills, pay attention to detail, have excellent communication skills and enjoy working in an international environment. You will get a holistic overview of how an internationally positioned employee share plan works and the challenges involved.   ",
+          "backgrounds": [
+            {
+              "id": "175987951",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175987952",
+              "constant_name": "Finance"
+            }
+          ],
+          "created_at": "2025-10-17T13:44:59Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 2160
+          }
+        },
+        {
+          "id": "1328588",
+          "title": "My Way​ Operations & Innovation Coordinator​ 2026-2027",
+          "organisation": {
+            "name": "PwC Global Partnership"
+          },
+          "status": "open",
+          "applicants_count": 31,
+          "openings": 1,
+          "description": "Coordinate 15-20 virtual and physical workshops for 300+ senior executives, tutors, and guest speakers in a Key Talent leadership program for PwC Senior Managers and Directors in Europe, possibly beyond, and provide essential technological support.",
+          "backgrounds": [
+            {
+              "id": "175982202",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175982203",
+              "constant_name": "Human Resources"
+            }
+          ],
+          "created_at": "2025-10-16T15:45:08Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 2375
+          }
+        },
+        {
+          "id": "1328500",
+          "title": "[CC] Human Resources Talent Management Coordinator and Analyst ",
+          "organisation": {
+            "name": "DHL Group"
+          },
+          "status": "open",
+          "applicants_count": 90,
+          "openings": 1,
+          "description": "This role focuses on designing, coordinating, and delivering talent management processes that enable DHL Group to attract, integrate, engage, and retain individuals with the mindset and capabilities to meet both current and future business needs. It involves close collaboration with colleagues, HR and line managers to ensure these processes and tools are effectively utilized and aligned with the company’s strategic priorities and goals.\n\nWe expect from our intern the following skills: thoughtful communication skills, capability to independently work on assigned projects, compassionate team player, able to work in a virtual, matrix organization with stakeholders at different levels, and a high degree of cultural sensitivity, systems and analytical mindset.",
+          "backgrounds": [
+            {
+              "id": "175979299",
+              "constant_name": "Human Resources"
+            },
+            {
+              "id": "175979300",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-10-14T12:13:59Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 2160
+          }
+        },
+        {
+          "id": "1328491",
+          "title": "[EXP] Project Support Officer ",
+          "organisation": {
+            "name": "DHL Group"
+          },
+          "status": "open",
+          "applicants_count": 102,
+          "openings": 1,
+          "description": "Projects support and leading process improvement initiative (including Data component).",
+          "backgrounds": [
+            {
+              "id": "175962097",
+              "constant_name": "Finance"
+            },
+            {
+              "id": "175962098",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175962099",
+              "constant_name": "Economics"
+            }
+          ],
+          "created_at": "2025-10-14T08:03:32Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 5
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 6
+            }
+          ],
+          "specifics_info": {
+            "salary": 1400
+          }
+        },
+        {
+          "id": "1328460",
+          "title": "Medical Advisor (Romanian Speaker) ",
+          "organisation": {
+            "name": "International Plus "
+          },
+          "status": "open",
+          "applicants_count": 1,
+          "openings": 2,
+          "description": "\nThe intern will be responsible for reaching out to existing and potential customers to present our product and service offering.",
+          "backgrounds": [
+            {
+              "id": "175956630",
+              "constant_name": "Sales"
+            }
+          ],
+          "created_at": "2025-10-13T13:42:00Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 22104
+          }
+        },
+        {
+          "id": "1328386",
+          "title": "Sales Support Intern",
+          "organisation": {
+            "name": "Samsung Electronics Latinoamérica (Zona Libre) S.A (SELA)"
+          },
+          "status": "open",
+          "applicants_count": 82,
+          "openings": 1,
+          "description": "Support in the management and follow up on the business cycle, KPIs & strategies set for strategic accounts, monitor sell thru / sell out operations in cooperation with key account managers, product managers & channel partners to build trust and reach mutual goals.",
+          "backgrounds": [
+            {
+              "id": "175926379",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175926380",
+              "constant_name": "Marketing"
+            }
+          ],
+          "created_at": "2025-10-08T16:41:02Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "USD"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 1540
+          }
+        },
+        {
+          "id": "1328376",
+          "title": "Export Manager Asistant",
+          "organisation": {
+            "name": "BLACK LIGHT ELEKTRONIK SANAYI VE TICARET A.S."
+          },
+          "status": "open",
+          "applicants_count": 66,
+          "openings": 2,
+          "description": "Exchange Participant is responsible for being the key point of contact between an organisation and its clients by: answering queries, offering advice and introducing new products. His/her work includes: organising\nsales visits, sales visits, demonstrating and presenting products.\n(Değişim Katılımcısı, bir kuruluş ile müşterileri arasında soruları yanıtlayarak, tavsiyelerde bulunarak ve yeni ürünleri tanıtarak kilit temas noktası olmaktan sorumludur. Çalışmaları şunları içerir: satış ziyaretleri\norganize etmek, satış ziyaretleri, ürünleri tanıtma ve sunma)\n",
+          "backgrounds": [
+            {
+              "id": "175922446",
+              "constant_name": "Marketing"
+            },
+            {
+              "id": "175922447",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-10-08T09:10:42Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "provided",
+            "food_covered": "covered",
+            "computer_provided": "provided",
+            "no_of_meals": "1"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 30000
+          }
+        },
+        {
+          "id": "1328328",
+          "title": "EMEA Senior Manager and Director Curriculum Coordinator",
+          "organisation": {
+            "name": "PwC Global Partnership"
+          },
+          "status": "open",
+          "applicants_count": 109,
+          "openings": 1,
+          "description": "Coordination of both in person and online workshops involving 600+ senior executives, tutors and guest speakers together with a team that is dedicated to delivering high quality development experiences for PwC Partners in EMEA region.",
+          "backgrounds": [
+            {
+              "id": "175975033",
+              "constant_name": "Human Resources"
+            },
+            {
+              "id": "175975034",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-10-06T16:23:37Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 2375
+          }
+        },
+        {
+          "id": "1328264",
+          "title": "Customer Service",
+          "organisation": {
+            "name": "OWHM Hospitality Management Lda"
+          },
+          "status": "open",
+          "applicants_count": 58,
+          "openings": 2,
+          "description": "Customer Service Representative is responsible for assisting customers with inquiries related to a company’s products and services. He/she will be instrumental in customer retention by addressing concerns and product issues, and by communicating in a professional, positive manner.",
+          "backgrounds": [
+            {
+              "id": "175878834",
+              "constant_name": "Linguistics"
+            }
+          ],
+          "created_at": "2025-10-03T15:35:53Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "1"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1630",
+              "from": "0830",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1630",
+              "from": "0830",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1630",
+              "from": "0830",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1630",
+              "from": "0830",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1630",
+              "from": "0830",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 0
+          }
+        },
+        {
+          "id": "1328227",
+          "title": "Policy & Advocacy Intern",
+          "organisation": {
+            "name": "Arunodhaya Trust"
+          },
+          "status": "open",
+          "applicants_count": 4,
+          "openings": 25,
+          "description": "The Policy & Advocacy Intern will support the institute in advancing its mission through research, stakeholder engagement, and policy initiatives. The intern will work with NGOs, government bodies, and international organizations to develop advocacy strategies, strengthen networks, and promote sustainable development goals.",
+          "backgrounds": [
+            {
+              "id": "175873567",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-10-02T16:34:59Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "covered",
+            "food_provided": "provided",
+            "food_covered": "covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "3"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "INR"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 0
+          }
+        },
+        {
+          "id": "1328225",
+          "title": "Social Impact & Sustainability Intern",
+          "organisation": {
+            "name": "Arunodhaya Trust"
+          },
+          "status": "open",
+          "applicants_count": 7,
+          "openings": 20,
+          "description": "The Social Impact & Sustainability Intern will play a key role in driving partnerships and projects that align with the institute’s mission of creating sustainable and inclusive development. The intern will support sustainability initiatives, strengthen collaborations with NGOs, corporations, and government bodies, and ensure that impact-driven projects are effectively executed.",
+          "backgrounds": [
+            {
+              "id": "175873385",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-10-02T16:18:30Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "covered",
+            "food_provided": "provided",
+            "food_covered": "covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "3"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "INR"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 0
+          }
+        },
+        {
+          "id": "1328194",
+          "title": "Junior Buying Specialist",
+          "organisation": {
+            "name": "SDSR - Sports Division SR"
+          },
+          "status": "open",
+          "applicants_count": 114,
+          "openings": 1,
+          "description": "As a Junior Buying Specialist you will play an active role in ensuring that our products and services are supplied efficiently and on time, supporting the business operations and following through each step of the process.",
+          "backgrounds": [
+            {
+              "id": "175866337",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175866338",
+              "constant_name": "Economics"
+            }
+          ],
+          "created_at": "2025-10-01T14:47:24Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "3",
+            "duration_type": "medium"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "1"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1500",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 950
+          }
+        },
+        {
+          "id": "1328156",
+          "title": "Young Professional Comercial",
+          "organisation": {
+            "name": "Samsung Electronics Latinoamerica"
+          },
+          "status": "open",
+          "applicants_count": 60,
+          "openings": 1,
+          "description": "Management and development of commercial skills for assigned clients in the territory of El Salvador",
+          "backgrounds": [
+            {
+              "id": "175860641",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175860642",
+              "constant_name": "Industrial engineering"
+            }
+          ],
+          "created_at": "2025-09-30T16:03:48Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "USD"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 1525
+          }
+        },
+        {
+          "id": "1327988",
+          "title": "[Impact Brazil] - Sales Intern",
+          "organisation": {
+            "name": "The Coffee"
+          },
+          "status": "open",
+          "applicants_count": 46,
+          "openings": 1,
+          "description": "The intern will join our Commercial Department, which is responsible for sales of our coffee franchise both nationally and internationally. The sales team specifically consists of four Sales Analysts, who manage franchise accounts, develop client relationships, and ensure the growth of our brand. There are occasional business trips to visit franchise locations in other states, providing the intern with exposure to different markets and operational insights. The office is located next to Praça do Japão, a popular tourist spot in Curitiba, offering a pleasant and inspiring workspace. Overall, the team culture is friendly, professional, and innovation-driven, with an emphasis on creativity, quality, and delivering excellent customer experiences. The intern will have the opportunity to engage with various aspects of franchise sales, learn from experienced professionals, and contribute to projects that shape the growth of The Coffee brand.",
+          "backgrounds": [
+            {
+              "id": "175838856",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-09-26T00:45:37Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "BRL"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 2500
+          }
+        },
+        {
+          "id": "1327981",
+          "title": "Medical Digital and Administrative Project Analyst ",
+          "organisation": {
+            "name": "Merck "
+          },
+          "status": "open",
+          "applicants_count": 43,
+          "openings": 1,
+          "description": "This role is responsible for delivering internal service activities across 17 countries, including facility management, infrastructure services, and administrative support, while ensuring business security and continuity to maximize efficiency. Key duties include coordinating and executing activities for multiple business units (Endocrinology, Fertility, Neurology, CMC, GM, and Immunology), managing calls, emails, and calendars, handling confidential matters, uploading medical materials, reviewing budgets, tracking expenses, and preparing reports. The position has a strong strategic impact, influencing colleagues, middle management, and senior leadership on technical and operational challenges, while contributing directly to outcomes, technical direction, and even strategic decision-making within its area of expertise.",
+          "backgrounds": [
+            {
+              "id": "175854814",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-09-25T16:36:41Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "USD"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 1350
+          }
+        },
+        {
+          "id": "1327607",
+          "title": "Project Coordinator",
+          "organisation": {
+            "name": "Brand Corridor (Pvt) Ltd"
+          },
+          "status": "open",
+          "applicants_count": 25,
+          "openings": 1,
+          "description": "Provides administrative and organizational support to an team, often acting as a first point of contact\n\nTypical duties include managing schedules, coordinating, handling correspondence, and preparing reports. \n\nneed strong communication, organizational, and time management skills, as well as proficiency in technology along with management. ",
+          "backgrounds": [
+            {
+              "id": "175816966",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-09-14T10:46:31Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "3",
+            "duration_type": "medium"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "USD"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 60000
+          }
+        },
+        {
+          "id": "1327439",
+          "title": "Assistant",
+          "organisation": {
+            "name": "SSK events"
+          },
+          "status": "open",
+          "applicants_count": 27,
+          "openings": 5,
+          "description": "Support event planning and logistics (venue, suppliers, schedules).\n\nAssist in coordinating with clients, partners, and vendors.\n\nHelp prepare event materials (programs, badges, signage).\n\nProvide administrative support (emails, documentation, follow-up).\n\nAssist on-site during events (registration, guest reception, coordination).\n\nEnsure smooth execution of event activities.",
+          "backgrounds": [
+            {
+              "id": "175866690",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-09-07T10:40:50Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TND"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            },
+            {
+              "to": "1400",
+              "from": "0900",
+              "name": "Saturday",
+              "day_number": 6
+            }
+          ],
+          "specifics_info": {
+            "salary": 900
+          }
+        },
+        {
+          "id": "1327354",
+          "title": "Guest Relations Executive",
+          "organisation": {
+            "name": "Steradian Capital Investments"
+          },
+          "status": "open",
+          "applicants_count": 9,
+          "openings": 2,
+          "description": "Expecting to a Guest Relations Officer to provide high - quality service to our hotel customers. You will address complaints and go the extra mile to make sure our guests are satisfied.",
+          "backgrounds": [
+            {
+              "id": "175692067",
+              "constant_name": "Public relations"
+            }
+          ],
+          "created_at": "2025-09-04T10:13:21Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "3",
+            "duration_type": "medium"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "provided",
+            "food_covered": "covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "3"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "USD"
+          },
+          "work_hours": [
+            {
+              "to": "2200",
+              "from": "1300",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "2200",
+              "from": "1300",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "2200",
+              "from": "1300",
+              "name": "Friday",
+              "day_number": 5
+            },
+            {
+              "to": "2200",
+              "from": "1300",
+              "name": "Saturday",
+              "day_number": 6
+            },
+            {
+              "to": "2200",
+              "from": "1300",
+              "name": "Sunday",
+              "day_number": 7
+            }
+          ],
+          "specifics_info": {
+            "salary": 60000
+          }
+        },
+        {
+          "id": "1327300",
+          "title": "Language Specialist - French ",
+          "organisation": {
+            "name": "Aitken Spence Travels (Pvt) Ltd"
+          },
+          "status": "open",
+          "applicants_count": 17,
+          "openings": 7,
+          "description": "A language specialist is mainly responsible for corresponding with\nour foreign tour operator partners in French language, doing any\ntranslation when required. Also communicating with clients while\nthey are on tour to provide a more personalized service and\nhanding day to day operational work at office is required. In\naddition, there will be the requirement of working as a translator\nfor French speaking clients during round tours.",
+          "backgrounds": [
+            {
+              "id": "175724815",
+              "constant_name": "Tourism & hotel management"
+            },
+            {
+              "id": "175724816",
+              "constant_name": "Marketing"
+            }
+          ],
+          "created_at": "2025-09-02T15:26:47Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "USD"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 500
+          }
+        },
+        {
+          "id": "1326732",
+          "title": "Translator",
+          "organisation": {
+            "name": "International Plus "
+          },
+          "status": "open",
+          "applicants_count": 13,
+          "openings": 45,
+          "description": "These will be full-time, on-site roles, supporting our international patients throughout their treatment journey. Languages will be in 2 languages at a time, translated to turkish. Turkish- Spanish, Tuskish-Russian, Turkis- Polish, Turkish- Italian.",
+          "backgrounds": [
+            {
+              "id": "175481609",
+              "constant_name": "Languages"
+            }
+          ],
+          "created_at": "2025-08-06T11:08:34Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1900",
+              "from": "1000",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 22104
+          }
+        },
+        {
+          "id": "1326713",
+          "title": "HR Specialist",
+          "organisation": {
+            "name": "Keys Payroll"
+          },
+          "status": "open",
+          "applicants_count": 24,
+          "openings": 1,
+          "description": "\nManage employee records and HR databases (contracts, leaves, attendance).\nHandle onboarding and offboarding processes, including orientation and documentation.\nSupport payroll processes (timesheets, deductions, benefits).\nPrepare HR documents (employment letters, certificates, NOCs).\nAct as a contact point for HR-related employee inquiries.\nTrack contract renewals and probation evaluations.\nEnsure compliance with labor laws and company policies.\nCoordinate with internal teams and external parties (e.g., insurance providers).\nAssist in audits and required documentation.",
+          "backgrounds": [
+            {
+              "id": "175487123",
+              "constant_name": "Human Resources"
+            }
+          ],
+          "created_at": "2025-08-05T13:56:33Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EGP"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Sunday",
+              "day_number": 7
+            }
+          ],
+          "specifics_info": {
+            "salary": 18000
+          }
+        },
+        {
+          "id": "1326706",
+          "title": "Sales Customer Service Support",
+          "organisation": {
+            "name": "Aytek Soğutma"
+          },
+          "status": "open",
+          "applicants_count": 138,
+          "openings": 2,
+          "description": "Customer Service Representative is responsible for assisting customers with inquiries related to a company’s products and services. He/she will be instrumental in customer retention by addressing concerns and product issues, and by communicating in a professional, positive manner.",
+          "backgrounds": [
+            {
+              "id": "175472646",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175472647",
+              "constant_name": "Human Resources"
+            }
+          ],
+          "created_at": "2025-08-05T05:25:52Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "1"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 30000
+          }
+        },
+        {
+          "id": "1326664",
+          "title": " Market Research & Insights Coordinator Trainee ONLY EU",
+          "organisation": {
+            "name": "UCB"
+          },
+          "status": "open",
+          "applicants_count": 86,
+          "openings": 4567892,
+          "description": "We are seeking a highly organized and proactive Market Research and Insights Coordinator to support the effectiveness and cohesion of our global insights team. This role plays a critical part in fostering collaboration, knowledge sharing, and continuous learning across the team. The ideal candidate will be passionate about team culture, communication, and operational excellence. You will closely collaborate with the regional market research & insights heads to ensure alignment with their team priorities.\n\nYou will also have the opportunity to strengthen your market research capabilities by supporting the setup of surveys designed to gather insights from our field teams at key moments in an asset’s lifecycle—such as product launches, new indication rollouts, and marketing campaign activations.\n",
+          "backgrounds": [
+            {
+              "id": "175448592",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175448593",
+              "constant_name": "Marketing"
+            }
+          ],
+          "created_at": "2025-08-01T13:45:02Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [
+            {
+              "id": "175448595"
+            },
+            {
+              "id": "175448596"
+            },
+            {
+              "id": "175448597"
+            },
+            {
+              "id": "175448598"
+            },
+            {
+              "id": "175448599"
+            },
+            {
+              "id": "175448600"
+            },
+            {
+              "id": "175448601"
+            },
+            {
+              "id": "175448602"
+            },
+            {
+              "id": "175448603"
+            },
+            {
+              "id": "175448604"
+            },
+            {
+              "id": "175448605"
+            },
+            {
+              "id": "175448606"
+            },
+            {
+              "id": "175448607"
+            },
+            {
+              "id": "175448608"
+            },
+            {
+              "id": "175448609"
+            },
+            {
+              "id": "175448610"
+            }
+          ],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 1700
+          }
+        },
+        {
+          "id": "1326503",
+          "title": "Data Analyst",
+          "organisation": {
+            "name": "Inzeb"
+          },
+          "status": "open",
+          "applicants_count": 122,
+          "openings": 2,
+          "description": "Data Analyst is responsible for acting as the key interface between the users and the project manager they gather information, document processes, and confirm the final documents with users.",
+          "backgrounds": [
+            {
+              "id": "175977253",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "175977254",
+              "constant_name": "Finance"
+            },
+            {
+              "id": "175977255",
+              "constant_name": "Economics"
+            }
+          ],
+          "created_at": "2025-07-22T13:28:16Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EUR"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "1000",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "1000",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "1000",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "1000",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "1000",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": null
+          }
+        },
+        {
+          "id": "1326491",
+          "title": "ACE Program | Global Program Coordinator (AIESECers Only)",
+          "organisation": {
+            "name": "Tata Consultancy Services Ltd."
+          },
+          "status": "open",
+          "applicants_count": 43,
+          "openings": 5,
+          "description": "[Flight ticket to home country, 2-weeks hotel stay, and health insurance provided] The ACE Program is a career development partnership between TCS and AIESEC that has the objective of providing youth with the opportunity to have exposure to highly qualified professional opportunities. In this role, you will be overseeing and managing the end-to-end operations of the TCS ACE Program, a strategic global initiative in partnership with AIESEC that brings international young professionals into Tata Consultancy Services (TCS) through cross-cultural, project-based internships. Responsible for global program expansion, stakeholder management, talent development, and aligning international internship experiences with TCS’s broader HR, diversity, and employer branding strategies.",
+          "backgrounds": [
+            {
+              "id": "175513564",
+              "constant_name": "Human Resources"
+            },
+            {
+              "id": "175513565",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-07-22T10:53:57Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "INR"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 5
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 6
+            }
+          ],
+          "specifics_info": {
+            "salary": 53000
+          }
+        },
+        {
+          "id": "1326116",
+          "title": "Sales and Customer Service Support",
+          "organisation": {
+            "name": "Tornado Makine Otomotiv İnşaat Sanayi ve Ticaret"
+          },
+          "status": "open",
+          "applicants_count": 111,
+          "openings": 7,
+          "description": "Customer Service and Sales Representative is responsible for assisting customers with inquiries related to a company's products and services. He/she will be instrumental in customer retention by addressing concerns and product issues, and by communicating in a professional, positive manner.",
+          "backgrounds": [
+            {
+              "id": "175271437",
+              "constant_name": "Public relations"
+            },
+            {
+              "id": "175271438",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-07-04T12:13:22Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "covered",
+            "food_provided": "provided",
+            "food_covered": "covered",
+            "computer_provided": "provided",
+            "no_of_meals": "1"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0800",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 35000
+          }
+        },
+        {
+          "id": "1325966",
+          "title": "ACE Program | French speaking Service Desk Analyst",
+          "organisation": {
+            "name": "Tata Consultancy Services Ltd."
+          },
+          "status": "open",
+          "applicants_count": 122,
+          "openings": 4,
+          "description": "Service Desk Analyst is providing multilingual infrastructure and application support for an international customer. The person will be the Single Point of Contact for the employees of our customer and all IT related problems will be reported to this team via email, phone, chat or web interface. All problems, incidents or service requests should be resolved on the level of the service desk or escalated to higher level resolver groups.",
+          "backgrounds": [
+            {
+              "id": "175350043",
+              "constant_name": "Computer sciences"
+            },
+            {
+              "id": "175350044",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-06-25T14:04:01Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "HUF"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 310000
+          }
+        },
+        {
+          "id": "1325344",
+          "title": "Customer Service for finance & accounting (German Speaker)",
+          "organisation": {
+            "name": "WMP Mexico Advisors"
+          },
+          "status": "open",
+          "applicants_count": 33,
+          "openings": 14,
+          "description": "Customer service plays an absolutely vital role in supporting a Key Account Manager (KAM) and is, in many ways, the backbone of successful key account relationships. While the KAM focuses on the strategic, long-term picture, customer service teams handle the day-to-day interactions that build trust and demonstrate consistent value.",
+          "backgrounds": [
+            {
+              "id": "175160795",
+              "constant_name": "Accounting"
+            },
+            {
+              "id": "175160796",
+              "constant_name": "Finance"
+            },
+            {
+              "id": "175160797",
+              "constant_name": "Business administration"
+            }
+          ],
+          "created_at": "2025-05-27T04:07:32Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "3",
+            "duration_type": "medium"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "MXN"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 6000
+          }
+        },
+        {
+          "id": "1325153",
+          "title": "ACE Program | Danish Language Coach",
+          "organisation": {
+            "name": "Tata Consultancy Services Ltd."
+          },
+          "status": "open",
+          "applicants_count": 3,
+          "openings": 7,
+          "description": "[Flight ticket to home country, 2-weeks hotel stay, and health insurance provided] In this role, the associate will be assisting and supervising the operations. The users in India rely on translation tool where the customer queries in native languages (Norwegian, Danish & Swedish) are translated in English and acted upon. An email is sent to the customer in the native language whilst translating the response from English into native languages. The SME will be assisting users in case the request is not getting translated properly, assist them with customizing the responses and performing quality audits to ensure accurate processing and translation. Language SMEs role will involve Quality Auditing, Coaching, Training, acting as an SME working on improving the translation accuracy.",
+          "backgrounds": [
+            {
+              "id": "175264600",
+              "constant_name": "Communication & journalism"
+            }
+          ],
+          "created_at": "2025-05-19T18:08:12Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "INR"
+          },
+          "work_hours": [
+            {
+              "to": "2100",
+              "from": "1200",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "2100",
+              "from": "1200",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "2100",
+              "from": "1200",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "2100",
+              "from": "1200",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "2100",
+              "from": "1200",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 53000
+          }
+        },
+        {
+          "id": "1323735",
+          "title": "Export & Sales Support Assistant",
+          "organisation": {
+            "name": "Anıl Lingerie & Homewear"
+          },
+          "status": "open",
+          "applicants_count": 132,
+          "openings": 21,
+          "description": "We are looking for a proactive, organized, and communicative Export & Sales Support Assistant who can support our sales and export operations. You will act as a central point of contact between our international agents, distributors, and internal team. \n\nRequirements:\n \nFluent in English (German is a strong plus).\nExcellent written communication and organizational skills.\nExperience in export, B2B customer service, or international sales support is a plus.\nFamiliarity with Excel, Google Workspace, and CRM tools.\nProblem-solving attitude and willingness to grow with a startup team.\nWhat We Offer:\n \nA chance to be part of a growing brand with an international presence.\nFlexible working hours and the possibility of remote work.\nFriendly and supportive team environment.\nOpportunities to take initiative and develop professionally.",
+          "backgrounds": [
+            {
+              "id": "174697884",
+              "constant_name": "Sales"
+            }
+          ],
+          "created_at": "2025-04-11T16:36:56Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "2",
+            "duration_type": "short"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 22104
+          }
+        },
+        {
+          "id": "1322154",
+          "title": "Talent Acquisition Specialist  German Speaker",
+          "organisation": {
+            "name": "TELUS DIGITAL DANIŞMANLIK VE MÜŞTERİ HİZMETLERİ AŞ"
+          },
+          "status": "open",
+          "applicants_count": 28,
+          "openings": 23,
+          "description": "Customer Service Representative is responsible for assisting customers with Inquiries related to a company's products and services. He/she will be Instrumental in customer retention by addressing concerns and product issues, and by communicating in a professional, positive manner. 2 Weeks Education, Working hours 08.00-01.00 shift system. +3k TL working from office bonus, %10 performance bonus. C1+ English, B2+ German speaker.  ",
+          "backgrounds": [
+            {
+              "id": "174380949",
+              "constant_name": "Public relations"
+            },
+            {
+              "id": "174380950",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "174380951",
+              "constant_name": "Human Resources"
+            }
+          ],
+          "created_at": "2025-03-04T23:29:16Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "4",
+            "duration_type": "long"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "provided",
+            "transportation_covered": "covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "TRY"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 35000
+          }
+        },
+        {
+          "id": "1321450",
+          "title": "Sales and Business Development Intern",
+          "organisation": {
+            "name": "www.Besteduonline.in (IPS Education & Learning) "
+          },
+          "status": "open",
+          "applicants_count": 41,
+          "openings": 14,
+          "description": "Working as a promoter, Marketer and devising strategies to drive online/offline traffic to the company and their website. Developing and managing digital marketing campaigns. Overseeing the social media strategy for the company, meeting visitors for Business & Admissions.\n \n",
+          "backgrounds": [
+            {
+              "id": "174230195",
+              "constant_name": "Marketing"
+            },
+            {
+              "id": "174230196",
+              "constant_name": "Education"
+            },
+            {
+              "id": "174230197",
+              "constant_name": "Public relations"
+            }
+          ],
+          "created_at": "2025-02-12T21:16:44Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "3",
+            "duration_type": "medium"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "provided",
+            "food_covered": "covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "3"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "INR"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "1000",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "1000",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "1000",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "1000",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "1000",
+              "name": "Friday",
+              "day_number": 5
+            },
+            {
+              "to": "1700",
+              "from": "1000",
+              "name": "Saturday",
+              "day_number": 6
+            }
+          ],
+          "specifics_info": {
+            "salary": 15000
+          }
+        },
+        {
+          "id": "1321275",
+          "title": "Business Development Executive",
+          "organisation": {
+            "name": "Silverkey Technologies Egypt"
+          },
+          "status": "open",
+          "applicants_count": 24,
+          "openings": 5,
+          "description": "Key Responsibilities:\n\n1. Business Growth & Sales\n2. Client Relationship Management\n3. Market Research & Strategy\n4. Reporting & Coordination",
+          "backgrounds": [
+            {
+              "id": "174221049",
+              "constant_name": "Sales"
+            }
+          ],
+          "created_at": "2025-02-05T19:08:39Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "3",
+            "duration_type": "medium"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "not_provided",
+            "accommodation_covered": "not_covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "not_provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "0"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "EGP"
+          },
+          "work_hours": [
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1800",
+              "from": "0900",
+              "name": "Sunday",
+              "day_number": 7
+            }
+          ],
+          "specifics_info": {
+            "salary": 15000
+          }
+        },
+        {
+          "id": "1321215",
+          "title": "Business Management and Analytics Intern",
+          "organisation": {
+            "name": "M.A.H.E."
+          },
+          "status": "open",
+          "applicants_count": 7,
+          "openings": 2,
+          "description": "The student will have the opportunity to work on an interdisciplinary research project at a research-oriented, multicultural university. This role offers exposure to diverse perspectives and methodologies, fostering collaboration across various fields of study. The student will engage in cutting-edge research, gaining valuable experience in problem-solving, critical thinking, and teamwork. This experience will enhance their academic and professional growth in an innovative and dynamic environment.",
+          "backgrounds": [
+            {
+              "id": "174419283",
+              "constant_name": "Business administration"
+            },
+            {
+              "id": "174419284",
+              "constant_name": "Statistics"
+            }
+          ],
+          "created_at": "2025-02-04T07:20:34Z",
+          "programmes": [
+            {
+              "short_name_display": "GTa"
+            }
+          ],
+          "opportunity_duration_type": {
+            "id": "3",
+            "duration_type": "medium"
+          },
+          "nationalities": [],
+          "logistics_info": {
+            "accommodation_provided": "provided",
+            "accommodation_covered": "covered",
+            "transportation_provided": "not_provided",
+            "transportation_covered": "not_covered",
+            "food_provided": "provided",
+            "food_covered": "not_covered",
+            "computer_provided": "not_provided",
+            "no_of_meals": "3"
+          },
+          "project_fee": {
+            "fee": 0,
+            "currency": "INR"
+          },
+          "work_hours": [
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Monday",
+              "day_number": 1
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Tuesday",
+              "day_number": 2
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Wednesday",
+              "day_number": 3
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Thursday",
+              "day_number": 4
+            },
+            {
+              "to": "1700",
+              "from": "0900",
+              "name": "Friday",
+              "day_number": 5
+            }
+          ],
+          "specifics_info": {
+            "salary": 6000
+          }
+        }
+      ]
+    }
+  }
+}

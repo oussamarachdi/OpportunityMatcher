@@ -1,0 +1,8 @@
+Pillow
+PyMuPDF
+groq
+python-dotenv
+sentence-transformers
+langchain
+chromadb
+pytesseract

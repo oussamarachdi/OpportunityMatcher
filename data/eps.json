@@ -1,0 +1,11 @@
+[
+  {
+    "id": 12345,
+    "full_name": "Oussama Rachdi",
+    "email": "rachdioussama33@gmail.com",
+    "person_profile": {
+      "backgrounds": [{"name": "Computer Science"}],
+      "selected_programmes": ["Global Talent"]
+    }
+  }
+]
